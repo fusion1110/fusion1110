@@ -51,17 +51,6 @@ I'm an IT undergrad who loves exploring the chaotic space where **software meets
 
 ---
 
-### Featured Projects
-
-| Project | Description | Tech Stack |
-| :--- | :--- | :--- |
-| **SentryMesh** | An **Offline IDS** using ESP-NOW mesh that tracks 802.11 probe requests to flag unknown devices in real-time. | `ESP32` `C++` `Networking` |
-| **SecureMeshConnect** | A resilient, encrypted Android mesh network using Wi-Fi Direct and Bluetooth for off-grid communication. | `Java` `Android SDK` `Cryptography` |
-| **ESP32 HID Emulator** | A **BadUSB-style platform** using ESP32-S2 to emulate HID keyboards for keystroke injection and security testing. | `C++` `HID` `Penetration Testing` |
-| **Home NAS** | A centralized storage & media server with automated backups built on OpenMediaVault. | `Raspberry Pi` `Linux` `OMV` |
-
----
-
 ### Through the Lens
 
 I enjoy exploring the world through photography, with a particular focus on macro details and wildlife.
